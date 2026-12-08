@@ -16,15 +16,15 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@magnitudedev/ai": "workspace:*",
     "@magnitudedev/icn-protocol": "workspace:*",
     "@magnitudedev/utils": "workspace:*",
-    "effect": "^3.21.2",
+    "effect": "^4.2.1",
     "@effect/rpc": "0.75.1"
   },
   "devDependencies": {
     "@effect/platform-bun": "^0.90.0",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   }
 }

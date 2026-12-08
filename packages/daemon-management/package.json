@@ -15,19 +15,19 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@magnitudedev/acn-protocol": "workspace:*",
     "@magnitudedev/release": "workspace:*",
     "@magnitudedev/storage": "workspace:*",
     "@magnitudedev/sdk": "workspace:*",
     "@magnitudedev/utils": "workspace:*",
     "dbus-native": "0.15.2",
-    "effect": "3.21.2"
+    "effect": "3.22.1"
   },
   "devDependencies": {
     "@effect/platform-bun": "^0.90.0",
     "@types/node": "^24",
     "node-api-headers": "1.9.0",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   }
 }
