@@ -13,13 +13,13 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@effect/platform-bun": "^0.90.0",
     "@magnitudedev/ai": "workspace:*",
     "@magnitudedev/roles": "workspace:*",
     "@magnitudedev/storage": "workspace:*",
     "@magnitudedev/utils": "workspace:*",
-    "effect": "3.21.2",
+    "effect": "3.22.1",
     "@magnitudedev/icn-protocol": "workspace:*"
   },
   "devDependencies": {
