@@ -11,7 +11,7 @@
     "build:native": "bun ../packages/daemon-management/scripts/build-native.ts && bun scripts/build-native.ts"
   },
   "dependencies": {
-    "@effect/platform": "^0.96.1",
+    "@effect/platform": "^0.97.2",
     "@effect/platform-node": "^0.107.0",
     "@effect/rpc": "0.75.1",
     "@magnitudedev/client-common": "workspace:*",
@@ -20,7 +20,7 @@
     "@magnitudedev/release": "workspace:*",
     "@magnitudedev/sdk": "workspace:*",
     "@magnitudedev/web": "workspace:*",
-    "effect": "^3.21.2",
+    "effect": "^4.2.1",
     "@magnitudedev/utils": "workspace:*",
     "@magnitudedev/version": "workspace:*",
     "@phosphor-icons/react": "^2.1.10"

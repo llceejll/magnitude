@@ -14,10 +14,10 @@
     "@magnitudedev/client-common": "workspace:*",
     "@magnitudedev/release": "workspace:*",
     "@magnitudedev/version": "workspace:*",
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@effect/platform-bun": "^0.90.0",
     "commander": "^14.0.1",
-    "effect": "^3.21.2",
+    "effect": "^4.2.1",
     "string-width": "^8.1.1",
     "@magnitudedev/daemon-management": "workspace:*",
     "@magnitudedev/harness-connections": "workspace:*"

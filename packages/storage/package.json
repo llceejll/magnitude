@@ -10,15 +10,15 @@
     "test": "bunx --bun vitest run src/types/session.test.ts src/types/custom-endpoints.test.ts src/types/model-state.test.ts src/io/structured-file.test.ts src/io/storage.test.ts src/io/boundary-architecture.test.ts src/state/document.test.ts src/state/default-initialization.test.ts src/config/storage.test.ts src/config/model-storage.test.ts src/config/network-access.test.ts src/sessions/storage.test.ts"
   },
   "dependencies": {
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@effect/platform-bun": "^0.90.0",
     "@magnitudedev/scratchpad": "workspace:*",
     "@magnitudedev/ai": "workspace:*",
     "@magnitudedev/acn-protocol": "workspace:*",
-    "effect": "^3.21.2"
+    "effect": "^4.2.1"
   },
   "devDependencies": {
     "@types/bun": "1.3.14",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   }
 }
