@@ -20,14 +20,14 @@
     "test": "bunx --bun vitest run"
   },
   "dependencies": {
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@magnitudedev/openapi-effect": "workspace:*",
-    "effect": "3.21.2"
+    "effect": "3.22.1"
   },
   "devDependencies": {
-    "@effect/platform": "^0.96.0",
+    "@effect/platform": "^0.97.2",
     "@effect/platform-bun": "^0.90.0",
     "@types/bun": "1.3.14",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   }
 }
